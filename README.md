@@ -1,71 +1,20 @@
-### Hi there, I'm Alejandro!
+# Alejandro
 
-As a **Helpdesk Analyst** in Quebec, I blend strong soft skills with robust technical knowledge to deliver top-notch IT support. Fluent in English, French, and Spanish, I'm passionate about continuous learning and eager to expand my expertise in network administration, cybersecurity, and programming.
+IT manager in Quebec. I started on the helpdesk and learned the rest by building.
 
-<p align="center">
-  <a href="https://github.com/ulen7">
-    <img src="https://github-readme-stats.vercel.app/api?username=ulen7&show_icons=true&theme=dracula&hide_border=true&count_private=true" alt="Alejandro's GitHub Stats" />
-  </a>
-  <a href="https://github.com/ulen7">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ulen7&layout=compact&theme=dracula&hide_border=true" alt="Top Languages" />
-  </a>
-</p>
+I run a homelab with real services on it, automate what I'd otherwise do by hand, and use AI deliberately: I read and test what it writes. I work in English, French and Spanish, and I'm learning German and Japanese.
 
----
-### Recent Activity
+## What I run
 
-<!--RECENT_ACTIVITY:start-->
-<!--RECENT_ACTIVITY:end-->
+* **Homelab:** Linux and Docker at home, with self-hosted services, monitoring, scheduled updates and backups.
+* **Network:** a home network with a firewall, managed switching and managed Wi-Fi, plus a Windows Server lab.
+* **AI:** I build with Claude Code. I also run project ideas past seven AI-generated advisors, which are interpretations of published work, not the people themselves, and none of them endorse me or my projects.
 
-<!--RECENT_ACTIVITY:last_update-->
-Last Updated: Thursday, December 3rd, 2026
-<!--RECENT_ACTIVITY:last_update_end-->
----
+## Public work
 
-### Skills & Expertise
+* [**mc_servermanager**](https://github.com/ulen7/mc_servermanager): a Docker-based Minecraft server manager.
+* [**Minecraft**](https://github.com/ulen7/Minecraft): notes on how I set up and back up my servers.
 
-* **Core Competencies**: Troubleshooting, IT Support, Customer Service, System Diagnostics
-* **Languages**: Fluent in French, English, and Spanish. Currently learning German and Japanese.
-* **Tech Stack & Tools**:
+## Contact
 
-    <p>
-        <img src="https://img.shields.io/badge/Microsoft_365-28A8EA?style=for-the-badge&logo=microsoft-office&logoColor=white" alt="Microsoft 365"/>
-        <img src="https://img.shields.io/badge/powershell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell"/>
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-        <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-        <img src="https://img.shields.io/badge/pfSense-B80000?style=for-the-badge&logo=pfsense&logoColor=white" alt="pfSense"/>
-        <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco"/>
-        <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
-        <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-    </p>
-
----
-
-### Projects & Interests
-
-* **Homelab**: Building a personal homelab on an Ubuntu-based Lenovo 920X mini PC. Utilizing **Docker**, I'm self-hosting services like **Traefik** (reverse proxy), **Portainer** (container management), **qBitTorrent**, a **Minecraft server**, and **Jellyfin** (media server).
-* **Networking**: Managing my home network with **pfSense** on a mini-PC, integrated with a **Cisco switch** to implement advanced network configurations and security policies.
-* **Web Development**: Actively exploring **React** to enhance my front-end development skills and build dynamic web applications.
-* **Scripting**: Developing practical automation scripts on my **Ubuntu Server** and improving efficiency with **PowerShell** for work-related tasks.
-* **AI**: Leveraging tools like **Gemini** and **ChatGPT** to enhance efficiency. I'm also exploring their capabilities for generating short visual content.
-
----
-
-### Learning Path
-
-Committed to lifelong learning, I'm actively focusing on these areas to grow as a skilled IT Analyst:
-
-* **Networking**: Deepening knowledge of protocols like $TCP/IP$, routing, and advanced architectures.
-* **Cybersecurity**: Studying security best practices, threat detection, and preventative measures.
-* **Linux**: Expanding expertise in command-line administration, server management, and Bash scripting.
-* **Development**: Building proficiency in **React** and mastering automation with **PowerShell**.
-* **Applied AI**: Exploring practical applications of AI and machine learning for efficiency.
-
----
-
-### Get in Touch
-
-Feel free to connect with me for collaborations, questions, or just to chat about tech!
-
-* [**LinkedIn**](https://www.linkedin.com/in/alensm/)
+[LinkedIn](https://www.linkedin.com/in/alensm/)
